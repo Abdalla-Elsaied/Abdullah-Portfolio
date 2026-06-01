@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Abdalla Elsaied – Full Stack .NET Developer. Portfolio showcasing ASP.NET Core, Angular, and modern web development projects." />
+    <meta name="keywords" content="Full Stack Developer, ASP.NET Core, Angular, .NET Developer, Egypt, Portfolio" />
+    <meta name="author" content="Abdalla Elsaied" />
+    <title>Abdalla Elsaied | Full Stack .NET Developer</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ======================== LOADING SCREEN ======================== -->
+    <div id="loader">
+      <div class="loader-inner">
+        <div class="loader-logo">AE</div>
+        <div class="loader-bar"><span></span></div>
+      </div>
+    </div>
+
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+      <div class="container">
+        <a class="navbar-brand" href="#hero">AE<span class="dot">.</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-icon"><span></span><span></span><span></span></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="#about"    data-i18n="nav.about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education" data-i18n="nav.education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience" data-i18n="nav.experience">Internships</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills"   data-i18n="nav.skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects"  data-i18n="nav.projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#achievements" data-i18n="nav.more">More</a></li>
+            <li class="nav-item ms-lg-2"><a class="nav-link btn-contact" href="#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+          <!-- ---- Controls: Theme + Language ---- -->
+          <div class="nav-controls d-flex align-items-center gap-2 ms-lg-3 mt-3 mt-lg-0">
+            <!-- Theme Toggle -->
+            <button id="themeToggle" class="ctrl-btn" aria-label="Toggle theme" title="Toggle light/dark">
+              <i class="fa-solid fa-moon" id="themeIcon"></i>
+            </button>
+            <!-- Language Toggle -->
+            <button id="langToggle" class="ctrl-btn lang-btn" aria-label="Toggle language">
+              <span id="langLabel">AR</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ======================== HERO ======================== -->
+    <section id="hero">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="container hero-inner">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 order-2 order-lg-1" data-aos="fade-right" data-aos-duration="900">
+            <p class="hero-greeting"><span class="wave">👋</span> <span data-i18n="hero.greeting">Hello, I'm</span></p>
+            <h1 class="hero-name"><span data-i18n="hero.name1">Abdalla</span> <br /><span data-i18n="hero.name2">Elsaied</span></h1>
+            <div class="hero-typed-wrapper">
+              <span id="typed-text"></span><span class="cursor">|</span>
+            </div>
+            <p class="hero-intro" data-i18n="hero.intro">
+              I build modern, scalable, and secure web applications using
+              <strong>ASP.NET Core</strong>, <strong>Angular</strong>,
+              <strong>SQL Server</strong>, and modern frontend technologies.
+            </p>
+            <div class="hero-actions d-flex flex-wrap gap-3 mt-4">
+              <a href="https://drive.google.com/file/d/1Lfpux3bh5tEweVY7YWIVjDU98YRcydKP/view?usp=sharing" class="btn-primary-glow" target="_blank">
+                <i class="fa-solid fa-download me-2"></i><span data-i18n="hero.btn.resume">Download Resume</span>
+              </a>
+              <a href="#projects" class="btn-outline-glow">
+                <i class="fa-solid fa-code me-2"></i><span data-i18n="hero.btn.projects">View Projects</span>
+              </a>
+              <a href="#contact" class="btn-outline-glow">
+                <i class="fa-solid fa-paper-plane me-2"></i><span data-i18n="hero.btn.contact">Contact Me</span>
+              </a>
+            </div>
+            <div class="hero-socials mt-4 d-flex gap-3">
+              <a href="https://linkedin.com/in/abdallah-elsaied" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://github.com/Abdalla-Elsaied" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="mailto:eng.abdallaelsaiedali@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+              <a href="https://codeforces.com/profile/Abdalla-Elsaied" target="_blank" aria-label="Codeforces"><i class="fa-solid fa-code"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2 text-center" data-aos="fade-left" data-aos-duration="900">
+            <div class="hero-avatar-wrap">
+              <div class="hero-avatar">
+                <div class="avatar-placeholder">
+                  <img src="img/secondimage.jpg" alt="Abdalla's Image" />
+                </div>
+              </div>
+              <div class="hero-badge badge-1"><i class="fa-brands fa-microsoft"></i> .NET</div>
+              <div class="hero-badge badge-2"><i class="fa-brands fa-angular"></i> Angular</div>
+              <div class="hero-badge badge-3"><i class="fa-solid fa-database"></i> SQL</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hero-scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ======================== STATS ======================== -->
+    <section id="stats" class="stats-bar">
+      <div class="container">
+        <div class="row g-4 justify-content-center text-center">
+          <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+            <div class="stat-item">
+              <span class="stat-num" data-target="3">0</span><span class="stat-suffix">+</span>
+              <p data-i18n="stats.years">Years Learning</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="stat-item">
+              <span class="stat-num" data-target="10">0</span><span class="stat-suffix">+</span>
+              <p data-i18n="stats.projects">Projects Built</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="stat-item">
+              <span class="stat-num" data-target="15">0</span><span class="stat-suffix">+</span>
+              <p data-i18n="stats.tech">Technologies</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="stat-item">
+              <span class="stat-num" data-target="43">0</span><span class="stat-suffix">rd</span>
+              <p data-i18n="stats.ecpc">ECPC Ranking</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ABOUT ======================== -->
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag" data-i18n="about.tag">Get to know me</span>
+          <h2 class="section-title"><span data-i18n="about.title">About</span> <span class="grad-text" data-i18n="about.title2">Me</span></h2>
+        </div>
+        <div class="row align-items-center gy-5 mt-2">
+          <div class="col-lg-5" data-aos="fade-right">
+            <div class="about-img-wrap">
+              <img src="img/myimage.jpeg" alt="Abdalla's Image" />
+              <div class="about-card-float">
+                <i class="fa-solid fa-location-dot"></i>
+                <span data-i18n="about.location">Tanta, Gharbia, Egypt</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <p class="about-body" data-i18n="about.p1">
+              I am a passionate <strong>Full Stack .NET Developer</strong> with experience building modern web applications using ASP.NET Core, Angular, Entity Framework Core, SQL Server, and modern frontend technologies.
+            </p>
+            <p class="about-body" data-i18n="about.p2">
+              My expertise spans both backend and frontend development, allowing me to build complete end-to-end solutions. I enjoy designing scalable architectures, developing secure RESTful APIs, creating responsive user interfaces, and solving complex software engineering problems.
+            </p>
+            <p class="about-body" data-i18n="about.p3">
+              I follow industry best practices including <strong>Clean Architecture</strong>, <strong>SOLID Principles</strong>, <strong>Dependency Injection</strong>, <strong>Repository Pattern</strong>, and <strong>Unit of Work</strong> to deliver maintainable, high-quality software solutions.
+            </p>
+            <div class="about-info-grid mt-4">
+              <div class="about-info-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <span class="label" data-i18n="about.phone">Phone</span>
+                  <span class="value">+20 114 944 4858</span>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <span class="label" data-i18n="about.email">Email</span>
+                  <span class="value">eng.abdallaelsaiedali@gmail.com</span>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <i class="fa-solid fa-map-pin"></i>
+                <div>
+                  <span class="label" data-i18n="about.loc">Location</span>
+                  <span class="value" data-i18n="about.locVal">Tanta, Egypt</span>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <div>
+                  <span class="label" data-i18n="about.degree">Degree</span>
+                  <span class="value" data-i18n="about.degreeVal">B.Eng. Computer Engineering</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== EDUCATION ======================== -->
+    <section id="education" class="section-block section-alt">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag" data-i18n="edu.tag">Academic Background</span>
+          <h2 class="section-title" data-i18n="edu.title">Edu<span>cation</span></h2>
+        </div>
+        <div class="timeline mt-5">
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="0">
+            <div class="tl-dot"><i class="fa-solid fa-building-columns"></i></div>
+            <div class="tl-card glass-card">
+              <div class="tl-header">
+                <div>
+                  <h4 data-i18n="edu.iti.name">Information Technology Institute (ITI)</h4>
+                  <p class="tl-sub" data-i18n="edu.iti.degree">Professional Diploma — Professional Development &amp; BI-infused CRM Track</p>
+                </div>
+                <span class="tl-date" data-i18n="edu.iti.date">Oct 2025 – Present</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="tl-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="tl-card glass-card">
+              <div class="tl-header">
+                <div>
+                  <h4 data-i18n="edu.tanta.name">Tanta University</h4>
+                  <p class="tl-sub" data-i18n="edu.tanta.degree">Bachelor of Engineering — Computer Engineering Department</p>
+                </div>
+                <span class="tl-date" data-i18n="edu.tanta.date">Sep 2020 – Jul 2025</span>
+              </div>
+              <div class="tl-detail mt-2">
+                <span class="badge-gpa" data-i18n="edu.tanta.gpa">GPA 3.4 / 4.0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== INTERNSHIPS ======================== -->
+    <section id="experience" class="section-block">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag" data-i18n="exp.tag">Work History</span>
+          <h2 class="section-title" data-i18n="exp.title">Intern<span>ships</span></h2>
+        </div>
+        <div class="timeline mt-5">
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="0">
+            <div class="tl-dot accent"><i class="fa-solid fa-briefcase"></i></div>
+            <div class="tl-card glass-card">
+              <div class="tl-header">
+                <div>
+                  <h4 data-i18n="exp.depi.name">Digital Egypt Pioneers Initiative (DEPI)</h4>
+                  <p class="tl-sub" data-i18n="exp.depi.role">.NET Web Developer Trainee</p>
+                </div>
+                <span class="tl-date" data-i18n="exp.depi.date">Apr 2024 – Oct 2024</span>
+              </div>
+              <ul class="tl-list mt-2">
+                <li data-i18n="exp.depi.li1">Developed ASP.NET Core applications</li>
+                <li data-i18n="exp.depi.li2">Built and documented REST APIs</li>
+                <li data-i18n="exp.depi.li3">Worked on full-stack development projects</li>
+                <li data-i18n="exp.depi.li4">Applied software engineering best practices</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="tl-dot accent"><i class="fa-solid fa-robot"></i></div>
+            <div class="tl-card glass-card">
+              <div class="tl-header">
+                <div>
+                  <h4 data-i18n="exp.zewail.name">Zewail City</h4>
+                  <p class="tl-sub" data-i18n="exp.zewail.role">Artificial Intelligence Intern</p>
+                </div>
+                <span class="tl-date" data-i18n="exp.zewail.date">Aug 2023 – Oct 2023</span>
+              </div>
+              <ul class="tl-list mt-2">
+                <li data-i18n="exp.zewail.li1">Built machine learning models</li>
+                <li data-i18n="exp.zewail.li2">Data preprocessing and feature engineering</li>
+                <li data-i18n="exp.zewail.li3">AI experimentation and model evaluation</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="tl-dot accent"><i class="fa-solid fa-lightbulb"></i></div>
+            <div class="tl-card glass-card">
+              <div class="tl-header">
+                <div>
+                  <h4 data-i18n="exp.innov.name">InnovEgypt – ITIDA</h4>
+                  <p class="tl-sub" data-i18n="exp.innov.role">Entrepreneurship Trainee</p>
+                </div>
+                <span class="tl-date" data-i18n="exp.innov.date">Jul 2022</span>
+              </div>
+              <ul class="tl-list mt-2">
+                <li data-i18n="exp.innov.li1">Innovation Management</li>
+                <li data-i18n="exp.innov.li2">Design Thinking</li>
+                <li data-i18n="exp.innov.li3">Entrepreneurship Training</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SKILLS ======================== -->
+    <section id="skills" class="section-block section-alt">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag" data-i18n="skills.tag">What I Know</span>
+          <h2 class="section-title">Tech <span>Skills</span></h2>
+        </div>
+        <div class="row g-4 mt-3">
+          <div class="col-md-6 col-xl-4" data-aos="fade-up" data-aos-delay="0">
+            <div class="skill-category glass-card">
+              <div class="skill-cat-header"><i class="fa-solid fa-code"></i> <span data-i18n="skills.lang">Languages</span></div>
+              <div class="skill-tags"><span>C#</span><span>JavaScript</span><span>Python</span></div>
+              <div class="skill-bars mt-3">
+                <div class="skill-bar-item"><span>C#</span><div class="bar"><div class="fill" data-width="92"></div></div></div>
+                <div class="skill-bar-item"><span>JavaScript</span><div class="bar"><div class="fill" data-width="82"></div></div></div>
+                <div class="skill-bar-item"><span>Python</span><div class="bar"><div class="fill" data-width="70"></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4" data-aos="fade-up" data-aos-delay="80">
+            <div class="skill-category glass-card">
+              <div class="skill-cat-header"><i class="fa-solid fa-server"></i> <span data-i18n="skills.backend">Backend</span></div>
+              <div class="skill-tags"><span>ASP.NET Core MVC</span><span>Web API</span><span>EF Core</span><span>RESTful APIs</span></div>
+              <div class="skill-bars mt-3">
+                <div class="skill-bar-item"><span>ASP.NET Core</span><div class="bar"><div class="fill" data-width="90"></div></div></div>
+                <div class="skill-bar-item"><span>EF Core</span><div class="bar"><div class="fill" data-width="85"></div></div></div>
+                <div class="skill-bar-item"><span>REST APIs</span><div class="bar"><div class="fill" data-width="88"></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4" data-aos="fade-up" data-aos-delay="160">
+            <div class="skill-category glass-card">
+              <div class="skill-cat-header"><i class="fa-solid fa-laptop-code"></i> <span data-i18n="skills.frontend">Frontend</span></div>
+              <div class="skill-tags"><span>Angular</span><span>HTML5</span><span>CSS3</span><span>Bootstrap 5</span><span>Sass</span><span>jQuery</span></div>
+              <div class="skill-bars mt-3">
+                <div class="skill-bar-item"><span>Angular</span><div class="bar"><div class="fill" data-width="85"></div></div></div>
+                <div class="skill-bar-item"><span>HTML/CSS</span><div class="bar"><div class="fill" data-width="90"></div></div></div>
+                <div class="skill-bar-item"><span>Bootstrap</span><div class="bar"><div class="fill" data-width="88"></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4" data-aos="fade-up" data-aos-delay="0">
+            <div class="skill-category glass-card">
+              <div class="skill-cat-header"><i class="fa-solid fa-database"></i> <span data-i18n="skills.db">Databases</span></div>
+              <div class="skill-tags"><span>SQL Server</span><span>Redis</span></div>
+              <div class="skill-bars mt-3">
+                <div class="skill-bar-item"><span>SQL Server</span><div class="bar"><div class="fill" data-width="88"></div></div></div>
+                <div class="skill-bar-item"><span>Redis</span><div class="bar"><div class="fill" data-width="65"></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4" data-aos="fade-up" data-aos-delay="80">
+            <div class="skill-category glass-card">
+              <div class="skill-cat-header"><i class="fa-solid fa-shield-halved"></i> <span data-i18n="skills.auth">Auth &amp; Security</span></div>
+              <div class="skill-tags"><span>JWT Authentication</span><span>ASP.NET Identity</span><span>Stripe</span><span>Paymob</span><span>Cloudinary</span></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4" data-aos="fade-up" data-aos-delay="160">
+            <div class="skill-category glass-card">
+              <div class="skill-cat-header"><i class="fa-solid fa-cubes"></i> <span data-i18n="skills.arch">Architecture</span></div>
+              <div class="skill-tags"><span>Clean Architecture</span><span>SOLID</span><span>DI</span><span>Repository</span><span>Unit of Work</span><span>OOP</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="tools-row mt-5" data-aos="fade-up">
+          <h5 class="tools-title" data-i18n="skills.tools">Tools &amp; Platforms</h5>
+          <div class="tools-list">
+            <div class="tool-chip"><i class="fa-solid fa-terminal"></i> Visual Studio</div>
+            <div class="tool-chip"><i class="fa-solid fa-code"></i> VS Code</div>
+            <div class="tool-chip"><i class="fa-brands fa-git-alt"></i> Git</div>
+            <div class="tool-chip"><i class="fa-brands fa-github"></i> GitHub</div>
+            <div class="tool-chip"><i class="fa-solid fa-satellite-dish"></i> Postman</div>
+            <div class="tool-chip"><i class="fa-solid fa-book-open"></i> Swagger</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PROJECTS ======================== -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag" data-i18n="proj.tag">What I've Built</span>
+          <h2 class="section-title">Featured <span>Projects</span></h2>
+        </div>
+        <div class="row g-4 mt-2">
+          <!-- JourneyMate -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+            <div class="project-card glass-card">
+              <div class="project-thumb">
+                <div class="thumb-placeholder thumb-blue">
+                  <img src="img/journymate.jpeg" alt="JourneyMate Screenshot" />
+                </div>
+                <div class="project-overlay">
+                  <a href="https://journeymate1.netlify.app" class="btn-icon" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                  <a href="https://github.com/Abdalla-Elsaied/JournyMate" target="_blank" class="btn-icon" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+              <div class="project-body">
+                <h4 data-i18n="proj.jm.name">JourneyMate</h4>
+                <p class="project-tagline" data-i18n="proj.jm.tagline">Smart Tourism Platform</p>
+                <p class="project-desc" data-i18n="proj.jm.desc">Developed backend services and management systems for a smart tourism platform. Built REST APIs for travel companies, booking management, itinerary planning, and administration dashboards.</p>
+                <div class="project-features mb-3">
+                  <span data-i18n="proj.jm.f1">Travel Management</span>
+                  <span data-i18n="proj.jm.f2">Booking System</span>
+                  <span data-i18n="proj.jm.f3">Admin Dashboard</span>
+                  <span data-i18n="proj.jm.f4">Payment Integration</span>
+                </div>
+                <div class="project-techs">
+                  <span>ASP.NET Core</span><span>React</span><span>SQL Server</span><span>EF Core</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- E-Commerce -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card glass-card">
+              <div class="project-thumb">
+                <div class="thumb-placeholder thumb-green">
+                  <img src="img/APIE-commece.png" alt="E-Commerce Api Screenshot" />
+                </div>
+                <div class="project-overlay">
+                  <a href="https://my-e-commerce.runasp.net/swagger/index.html" class="btn-icon" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                  <a href="https://github.com/Abdalla-Elsaied/E-Commerce_NET_API" target="_blank" class="btn-icon" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+              <div class="project-body">
+                <h4 data-i18n="proj.ec.name">E-Commerce Api</h4>
+                <p class="project-tagline" data-i18n="proj.ec.tagline">Scalable Backend API</p>
+                <p class="project-desc" data-i18n="proj.ec.desc">Developed a scalable e-commerce backend API supporting products, categories, carts, orders, authentication, and payment processing.</p>
+                <div class="project-features mb-3">
+                  <span data-i18n="proj.ec.f1">Authentication</span>
+                  <span data-i18n="proj.ec.f2">Product Management</span>
+                  <span data-i18n="proj.ec.f3">Shopping Cart</span>
+                  <span data-i18n="proj.ec.f4">Payments</span>
+                </div>
+                <div class="project-techs">
+                  <span>ASP.NET Core</span><span>SQL Server</span><span>JWT Auth</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Resort Hub -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-card glass-card">
+              <div class="project-thumb">
+                <div class="thumb-placeholder thumb-orange">
+                  <img src="img/MVCRust.png" alt="Rust Hub Screenshot" />
+                </div>
+                <div class="project-overlay">
+                  <a href="https://resorthub.runasp.net" class="btn-icon" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                  <a href="https://github.com/Abdalla-Elsaied/Resort-Hub" target="_blank" class="btn-icon" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+              <div class="project-body">
+                <h4 data-i18n="proj.rh.name">Resort Hub</h4>
+                <p class="project-tagline" data-i18n="proj.rh.tagline">Full-featured villa booking web application</p>
+                <p class="project-desc" data-i18n="proj.rh.desc">It allows guests to browse and book villas, while admins manage listings, users, and reservations through a dedicated dashboard.</p>
+                <div class="project-features mb-3">
+                  <span data-i18n="proj.rh.f1">Register &amp; Login</span>
+                  <span data-i18n="proj.rh.f2">Role-Based Auth</span>
+                  <span data-i18n="proj.rh.f3">Book Villas</span>
+                  <span data-i18n="proj.rh.f4">Google OAuth2</span>
+                </div>
+                <div class="project-techs">
+                  <span>ASP.NET</span><span>SQL Server</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ACHIEVEMENTS + VOLUNTEERING + LANGUAGES ======================== -->
+    <section id="achievements" class="section-block section-alt">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Achievements -->
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <div class="section-header text-start mb-4">
+              <span class="section-tag" data-i18n="ach.tag">Recognition</span>
+              <h2 class="section-title">Achieve<span>ments</span></h2>
+            </div>
+            <div class="achieve-card glass-card">
+              <div class="achieve-icon"><i class="fa-solid fa-trophy"></i></div>
+              <h5 data-i18n="ach.title">43rd Place — ECPC Qualifications</h5>
+              <p data-i18n="ach.desc">Ranked 43rd out of 230 teams in the Egyptian Collegiate Programming Contest Qualifications (2023).</p>
+            </div>
+          </div>
+          <!-- Volunteering -->
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="section-header text-start mb-4">
+              <span class="section-tag" data-i18n="vol.tag">Community</span>
+              <h2 class="section-title">Volun<span>teering</span></h2>
+            </div>
+            <div class="vol-list d-flex flex-column gap-3">
+              <div class="vol-card glass-card">
+                <div class="vol-icon"><i class="fa-brands fa-ieee"></i></div>
+                <div>
+                  <h6 data-i18n="vol.ieee.name">IEEE Tanta Student Branch</h6>
+                  <p data-i18n="vol.ieee.role">Public Relations Specialist</p>
+                  <span data-i18n="vol.ieee.date">Oct 2022 – Jul 2025</span>
+                </div>
+              </div>
+              <div class="vol-card glass-card">
+                <div class="vol-icon"><i class="fa-brands fa-google"></i></div>
+                <div>
+                  <h6 data-i18n="vol.gdsc.name">Google Developer Student Club</h6>
+                  <p data-i18n="vol.gdsc.role">Public Relations Specialist</p>
+                  <span data-i18n="vol.gdsc.date">Sep 2023 – Jul 2024</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Languages -->
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="section-header text-start mb-4">
+              <span class="section-tag" data-i18n="lang.tag">Communication</span>
+              <h2 class="section-title">Lan<span>guages</span></h2>
+            </div>
+            <div class="lang-list d-flex flex-column gap-3">
+              <div class="lang-card glass-card">
+                <div class="lang-flag">🇪🇬</div>
+                <div class="lang-info">
+                  <h6 data-i18n="lang.ar">Arabic</h6>
+                  <span class="lang-level native" data-i18n="lang.native">Native</span>
+                </div>
+                <div class="lang-dots">
+                  <span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span>
+                </div>
+              </div>
+              <div class="lang-card glass-card">
+                <div class="lang-flag">🇬🇧</div>
+                <div class="lang-info">
+                  <h6 data-i18n="lang.en">English</h6>
+                  <span class="lang-level inter" data-i18n="lang.inter">Intermediate</span>
+                </div>
+                <div class="lang-dots">
+                  <span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot"></span><span class="dot"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CONTACT ======================== -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag" data-i18n="contact.tag">Get In Touch</span>
+          <h2 class="section-title">Contact <span>Me</span></h2>
+        </div>
+        <div class="row g-5 mt-2">
+          <div class="col-lg-5" data-aos="fade-right">
+            <div class="contact-info-grid">
+              <a href="tel:+201149444858" class="contact-info-card glass-card">
+                <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+                <div><span class="ci-label" data-i18n="contact.phone">Phone</span><span class="ci-value">+20 114 944 4858</span></div>
+              </a>
+              <a href="mailto:eng.abdallaelsaiedali@gmail.com" class="contact-info-card glass-card">
+                <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div><span class="ci-label" data-i18n="contact.email">Email</span><span class="ci-value">eng.abdallaelsaiedali@gmail.com</span></div>
+              </a>
+              <div class="contact-info-card glass-card">
+                <div class="ci-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                <div><span class="ci-label" data-i18n="contact.loc">Location</span><span class="ci-value" data-i18n="about.locVal">Tanta, Egypt</span></div>
+              </div>
+              <a href="https://linkedin.com/in/abdallah-elsaied" target="_blank" class="contact-info-card glass-card">
+                <div class="ci-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div><span class="ci-label">LinkedIn</span><span class="ci-value">linkedin.com/in/abdallah-elsaied</span></div>
+              </a>
+              <a href="https://github.com/Abdalla-Elsaied" target="_blank" class="contact-info-card glass-card">
+                <div class="ci-icon"><i class="fa-brands fa-github"></i></div>
+                <div><span class="ci-label">GitHub</span><span class="ci-value">github.com/Abdalla-Elsaied</span></div>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <div class="contact-form glass-card">
+              <h4 class="mb-4" data-i18n="contact.form.title">Send a Message</h4>
+              <div id="form-success" class="form-success-msg d-none">
+                <i class="fa-solid fa-circle-check"></i> <span data-i18n="contact.form.success">Thanks for reaching out! I'll get back to you soon.</span>
+              </div>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label data-i18n="contact.form.name">Full Name</label>
+                    <input type="text" id="cf-name" data-i18n-ph="contact.form.name_ph" placeholder="John Doe" />
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label data-i18n="contact.form.email">Email Address</label>
+                    <input type="email" id="cf-email" data-i18n-ph="contact.form.email_ph" placeholder="john@example.com" />
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group">
+                    <label data-i18n="contact.form.subject">Subject</label>
+                    <input type="text" id="cf-subject" data-i18n-ph="contact.form.subject_ph" placeholder="Project Collaboration" />
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group">
+                    <label data-i18n="contact.form.message">Message</label>
+                    <textarea id="cf-message" rows="5" data-i18n-ph="contact.form.message_ph" placeholder="Hello Abdalla, I'd like to discuss..."></textarea>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button class="btn-primary-glow w-100" id="cf-submit">
+                    <i class="fa-solid fa-paper-plane me-2"></i><span data-i18n="contact.form.send">Send Message</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-brand">AE<span class="dot">.</span></div>
+          <p class="footer-copy" data-i18n="footer.copy">© 2026 Abdalla Elsaied. All Rights Reserved.</p>
+          <div class="footer-socials">
+            <a href="https://linkedin.com/in/abdallah-elsaied" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/Abdalla-Elsaied" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:eng.abdallaelsaiedali@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://codeforces.com/profile/Abdalla-Elsaied" target="_blank" aria-label="Codeforces"><i class="fa-solid fa-code"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button id="scrollTop" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
